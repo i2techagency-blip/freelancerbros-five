@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Freelancer Bros</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-dot"></span> Freelancer Bros
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link " href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link " href="services.html">Services</a></li>
+<li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+<li class="nav-item"><a class="nav-link " href="blog.html">Blog</a></li>
+<li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        <a href="login.html" class="btn-outline-custom py-2 px-3">Login</a>
+        <a href="contact.html" class="btn-primary-custom py-2 px-3">Let's talk</a>
+      </div>
+    </div>
+  </div>
+</nav>
+  
+<section class="page-header">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb small mb-2">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Portfolio</li>
+      </ol>
+    </nav>
+    <h1 class="fw-bold display-5 mb-3">Selected work &amp; case studies</h1>
+    <p class="lead text-muted mb-4" style="max-width:650px;">SaaS platforms, connected sales systems, and custom web applications built for real operational results.</p>
+
+    <!-- Category Filter Buttons -->
+    <div class="d-flex flex-wrap gap-2">
+      <button class="btn-primary-custom py-2 px-3" data-filter="all">All Projects</button>
+      <button class="btn-outline-custom py-2 px-3" data-filter="saas">Web Apps &amp; SaaS</button>
+      <button class="btn-outline-custom py-2 px-3" data-filter="crm">Zoho CRM</button>
+      <button class="btn-outline-custom py-2 px-3" data-filter="payments">Payments &amp; Web</button>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 my-3">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 portfolio-item" data-category="saas">
+        <div class="case-card">
+          <div class="case-preview edu">
+            <span class="badge bg-white text-dark align-self-start">Education &amp; SaaS</span>
+            <div>
+              <h4 class="text-white fw-bold mb-1">Eduskon Platform</h4>
+              <p class="small text-white-50 mb-0">Multi-tenant School ERP</p>
+            </div>
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <p class="text-muted small">Unified portal for student records, automated attendance, homework submissions, and fee management.</p>
+            <div class="mb-3">
+              <span class="badge bg-light text-dark border">Next.js</span>
+              <span class="badge bg-light text-dark border">Node.js</span>
+              <span class="badge bg-light text-dark border">MongoDB</span>
+            </div>
+            <div class="outcome-box">
+              <div class="small text-muted">Outcome</div>
+              <div class="fw-bold small">Centralized school operations</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 portfolio-item" data-category="crm">
+        <div class="case-card">
+          <div class="case-preview crm">
+            <span class="badge bg-white text-dark align-self-start">CRM &amp; Automation</span>
+            <div>
+              <h4 class="text-white fw-bold mb-1">Sales CRM Automation</h4>
+              <p class="small text-white-50 mb-0">Zoho One &amp; Deluge Workflows</p>
+            </div>
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <p class="text-muted small">Automated website &amp; WhatsApp lead ingestion into Zoho CRM with round-robin rep assignment and SLA reminders.</p>
+            <div class="mb-3">
+              <span class="badge bg-light text-dark border">Zoho CRM</span>
+              <span class="badge bg-light text-dark border">Deluge</span>
+              <span class="badge bg-light text-dark border">Webhooks</span>
+            </div>
+            <div class="outcome-box">
+              <div class="small text-muted">Outcome</div>
+              <div class="fw-bold small">60% faster lead response time</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 portfolio-item" data-category="payments">
+        <div class="case-card">
+          <div class="case-preview pay">
+            <span class="badge bg-white text-dark align-self-start">Payments &amp; Integrations</span>
+            <div>
+              <h4 class="text-white fw-bold mb-1">Razorpay Checkout Flow</h4>
+              <p class="small text-white-50 mb-0">Real-time Order &amp; Webhook Engine</p>
+            </div>
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <p class="text-muted small">Custom checkout UI integrated with Razorpay Orders API, automated invoice PDFs, and CRM deal updates.</p>
+            <div class="mb-3">
+              <span class="badge bg-light text-dark border">React</span>
+              <span class="badge bg-light text-dark border">Node.js</span>
+              <span class="badge bg-light text-dark border">Razorpay</span>
+            </div>
+            <div class="outcome-box">
+              <div class="small text-muted">Outcome</div>
+              <div class="fw-bold small">Zero manual payment reconciliation</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 portfolio-item" data-category="saas">
+        <div class="case-card">
+          <div class="case-preview edu">
+            <span class="badge bg-white text-dark align-self-start">Client Portal</span>
+            <div>
+              <h4 class="text-white fw-bold mb-1">B2B Service Client Hub</h4>
+              <p class="small text-white-50 mb-0">Project Tracking &amp; Billing Portal</p>
+            </div>
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <p class="text-muted small">Dedicated portal where agency clients review deliverables, approve milestones, and download GST invoices.</p>
+            <div class="mb-3">
+              <span class="badge bg-light text-dark border">React</span>
+              <span class="badge bg-light text-dark border">PostgreSQL</span>
+              <span class="badge bg-light text-dark border">AWS</span>
+            </div>
+            <div class="outcome-box">
+              <div class="small text-muted">Outcome</div>
+              <div class="fw-bold small">40% reduction in status emails</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 portfolio-item" data-category="crm">
+        <div class="case-card">
+          <div class="case-preview crm">
+            <span class="badge bg-white text-dark align-self-start">Zoho Books + CRM</span>
+            <div>
+              <h4 class="text-white fw-bold mb-1">Quote-to-Cash Sync</h4>
+              <p class="small text-white-50 mb-0">Automated Invoicing Pipeline</p>
+            </div>
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <p class="text-muted small">Two-way sync between Zoho CRM deals and Zoho Books invoices so finance and sales always share live numbers.</p>
+            <div class="mb-3">
+              <span class="badge bg-light text-dark border">Zoho One</span>
+              <span class="badge bg-light text-dark border">Zoho Books</span>
+              <span class="badge bg-light text-dark border">REST API</span>
+            </div>
+            <div class="outcome-box">
+              <div class="small text-muted">Outcome</div>
+              <div class="fw-bold small">Instant invoice generation on deal win</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 portfolio-item" data-category="payments">
+        <div class="case-card">
+          <div class="case-preview pay">
+            <span class="badge bg-white text-dark align-self-start">Corporate Website</span>
+            <div>
+              <h4 class="text-white fw-bold mb-1">High-Speed Agency Site</h4>
+              <p class="small text-white-50 mb-0">SEO &amp; Conversion Redesign</p>
+            </div>
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <p class="text-muted small">Complete frontend architecture overhaul achieving 99/100 Lighthouse performance and doubling inbound leads.</p>
+            <div class="mb-3">
+              <span class="badge bg-light text-dark border">HTML5</span>
+              <span class="badge bg-light text-dark border">Bootstrap 5</span>
+              <span class="badge bg-light text-dark border">Technical SEO</span>
+            </div>
+            <div class="outcome-box">
+              <div class="small text-muted">Outcome</div>
+              <div class="fw-bold small">2.1x increase in qualified enquiries</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <a class="navbar-brand text-white mb-3 d-inline-flex" href="index.html">
+          <span class="brand-dot"></span> Freelancer Bros
+        </a>
+        <p class="text-secondary small pe-lg-4">
+          Websites, SaaS products, and Zoho CRM automation. Thoughtful development, from the first idea to what comes next.
+        </p>
+        <a href="about.html" class="text-white text-decoration-none small fw-semibold">Meet the Developer &rarr;</a>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Our work</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>What we do</h5>
+        <ul>
+          <li><a href="services.html">Custom web development</a></li>
+          <li><a href="services.html">Website design</a></li>
+          <li><a href="services.html">Zoho CRM automation</a></li>
+          <li><a href="services.html">E-commerce development</a></li>
+          <li><a href="services.html">API integrations</a></li>
+          <li><a href="services.html">Website maintenance</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>Let's talk</h5>
+        <ul class="small text-secondary">
+          <li><i class="bi bi-envelope me-2 text-primary"></i> hello@youragency.com</li>
+          <li><i class="bi bi-telephone me-2 text-primary"></i> +91 98765 43210</li>
+          <li class="mt-3 text-white-50">Based in India.<br>Working with businesses worldwide.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <div>&copy; 2026 Freelancer Bros. All rights reserved.</div>
+      <a href="#" id="backToTop" class="text-secondary text-decoration-none">Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

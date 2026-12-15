@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Freelancer Bros</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-dot"></span> Freelancer Bros
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link " href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link " href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link " href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link " href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        <a href="login.html" class="btn-outline-custom py-2 px-3">Login</a>
+        <a href="contact.html" class="btn-primary-custom py-2 px-3">Let's talk</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="page-header">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb small mb-2">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Contact</li>
+      </ol>
+    </nav>
+    <h1 class="fw-bold display-5 mb-3">Let's talk about your next project.</h1>
+    <p class="lead text-muted mb-0" style="max-width:650px;">A new website, a SaaS idea, or a workflow that could work better. Tell us what you have in mind, and let's figure it out together.</p>
+  </div>
+</section>
+
+<section class="py-5 my-3">
+  <div class="container">
+    <div class="row g-5">
+      <!-- Left Contact Info -->
+      <div class="col-lg-5">
+        <h4 class="fw-bold mb-3">Choose the way that works best for you.</h4>
+        <p class="text-muted small mb-4">Send the form for a structured brief, or get in touch directly when a quick conversation makes more sense.</p>
+
+        <div class="d-flex flex-column gap-3 mb-4">
+          <div class="p-3 border rounded-3 d-flex align-items-center gap-3">
+            <div class="icon-box mb-0"><i class="bi bi-envelope"></i></div>
+            <div>
+              <div class="small text-muted">Email us</div>
+              <div class="fw-bold">hello@youragency.com</div>
+            </div>
+          </div>
+
+          <div class="p-3 border rounded-3 d-flex align-items-center gap-3">
+            <div class="icon-box mb-0"><i class="bi bi-telephone"></i></div>
+            <div>
+              <div class="small text-muted">Give us a call</div>
+              <div class="fw-bold">+91 98765 43210</div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/919876543210" target="_blank" class="p-3 border rounded-3 d-flex align-items-center gap-3 text-decoration-none text-dark">
+            <div class="icon-box mb-0 bg-success bg-opacity-10 text-success"><i class="bi bi-whatsapp"></i></div>
+            <div>
+              <div class="small text-muted">Direct chat</div>
+              <div class="fw-bold">Chat on WhatsApp</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="p-4 bg-light rounded-3 border">
+          <div class="small fw-semibold mb-2"><i class="bi bi-clock text-primary me-2"></i>Usually reply within 24 hours</div>
+          <div class="small text-muted mb-2"><i class="bi bi-globe text-primary me-2"></i>Based in India. Working worldwide.</div>
+          <div class="small text-muted"><i class="bi bi-shield-lock text-primary me-2"></i>Private conversations &bull; Full code ownership</div>
+        </div>
+      </div>
+
+      <!-- Right Project Enquiry Form -->
+      <div class="col-lg-7">
+        <div class="custom-card p-4 p-md-5">
+          <span class="eyebrow-text">Project enquiry</span>
+          <h3 class="fw-bold mb-4">Tell us about your project</h3>
+
+          <div id="formSuccessAlert" class="alert alert-success d-none" role="alert">
+            <i class="bi bi-check-circle-fill me-2"></i> Thank you! Your project brief has been received. We will review it and reply within 24 hours.
+          </div>
+          <div id="formErrorAlert" class="alert alert-danger d-none" role="alert"></div>
+
+          <form id="projectEnquiryForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-12">
+                <label class="form-label fw-semibold small">Your name *</label>
+                <input type="text" class="form-control" placeholder="e.g. Rahul Sharma" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold small">Email address *</label>
+                <input type="email" class="form-control" placeholder="name@company.com" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold small">Phone / WhatsApp number</label>
+                <input type="tel" class="form-control" placeholder="+91 98765 43210">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold small">Project type</label>
+                <select class="form-select">
+                  <option value="">Select project type</option>
+                  <option>Website Development</option>
+                  <option>Web App / SaaS</option>
+                  <option>CRM / Zoho Integration</option>
+                  <option>E-commerce</option>
+                  <option>Automation</option>
+                  <option>Consultation / Not sure yet</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold small">Budget range *</label>
+                <select class="form-select" required>
+                  <option value="">Select budget</option>
+                  <option>Under $1,000 (₹40k – ₹80k)</option>
+                  <option>$1,000 - $3,000 (₹80k – ₹2.5L)</option>
+                  <option>$3,000 - $6,000 (₹2.5L – ₹5L)</option>
+                  <option>$6,000+ (₹5L+)</option>
+                  <option>Not decided</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label fw-semibold small">What do you have in mind? *</label>
+                <textarea class="form-control" rows="4" placeholder="Briefly describe your goals, timeline, or existing website..." required></textarea>
+              </div>
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn-primary-custom w-100 justify-content-center py-3">
+                  Send message <i class="bi bi-send"></i>
+                </button>
+                <p class="text-center text-muted small mt-2 mb-0">Your details stay private. No spam, ever.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <a class="navbar-brand text-white mb-3 d-inline-flex" href="index.html">
+          <span class="brand-dot"></span> Freelancer Bros
+        </a>
+        <p class="text-secondary small pe-lg-4">
+          Websites, SaaS products, and Zoho CRM automation. Thoughtful development, from the first idea to what comes next.
+        </p>
+        <a href="about.html" class="text-white text-decoration-none small fw-semibold">Meet the Developer &rarr;</a>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Our work</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>What we do</h5>
+        <ul>
+          <li><a href="services.html">Custom web development</a></li>
+          <li><a href="services.html">Website design</a></li>
+          <li><a href="services.html">Zoho CRM automation</a></li>
+          <li><a href="services.html">E-commerce development</a></li>
+          <li><a href="services.html">API integrations</a></li>
+          <li><a href="services.html">Website maintenance</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>Let's talk</h5>
+        <ul class="small text-secondary">
+          <li><i class="bi bi-envelope me-2 text-primary"></i> hello@youragency.com</li>
+          <li><i class="bi bi-telephone me-2 text-primary"></i> +91 98765 43210</li>
+          <li class="mt-3 text-white-50">Based in India.<br>Working with businesses worldwide.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <div>&copy; 2026 Freelancer Bros. All rights reserved.</div>
+      <a href="#" id="backToTop" class="text-secondary text-decoration-none">Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    (function () {
+      const SHEET_URL = "https://script.google.com/macros/s/AKfycbxNfkacXi4cat8K5tz-ltkYD0WKx7FnPlb2f65DI5LV0N1JdMV58TFf2pVFAP-Th-3k/exec";
+      const form = document.getElementById("projectEnquiryForm");
+      const successEl = document.getElementById("formSuccessAlert");
+      const errorEl = document.getElementById("formErrorAlert");
+      if (!form) return;
+
+      const nameInput = form.querySelector('input[type="text"]');
+      const emailInput = form.querySelector('input[type="email"]');
+      const phoneInput = form.querySelector('input[type="tel"]');
+      const selects = form.querySelectorAll("select");
+      const projectSelect = selects[0] || null;
+      const budgetSelect = selects[1] || null;
+      const briefTextarea = form.querySelector("textarea");
+      const submitBtn = form.querySelector('button[type="submit"]');
+
+      function showError(msg) {
+        if (successEl) successEl.classList.add("d-none");
+        if (errorEl) {
+          errorEl.textContent = msg;
+          errorEl.classList.remove("d-none");
+        }
+      }
+
+      function showSuccess() {
+        if (errorEl) errorEl.classList.add("d-none");
+        if (successEl) successEl.classList.remove("d-none");
+      }
+
+      function clearAlerts() {
+        if (errorEl) errorEl.classList.add("d-none");
+        if (successEl) successEl.classList.add("d-none");
+      }
+
+      async function fetchWithTimeout(url, options, timeoutMs) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), timeoutMs || 4000);
+        try {
+          return await fetch(url, { ...(options || {}), signal: controller.signal });
+        } finally {
+          clearTimeout(timer);
+        }
+      }
+
+      async function getVisitorGeo() {
+        try {
+          const res = await fetchWithTimeout("https://ipwho.is/", { cache: "no-store" }, 3500);
+          if (res.ok) {
+            const data = await res.json();
+            if (data && data.success) {
+              return {
+                ip: data.ip || "Unknown",
+                country: data.country || "Unknown",
+                location: [data.city, data.region, data.country].filter(Boolean).join(", ")
+              };
+            }
+          }
+        } catch (_) {}
+
+        try {
+          const res2 = await fetchWithTimeout("https://api.ipify.org?format=json", { cache: "no-store" }, 3000);
+          if (res2.ok) {
+            const d2 = await res2.json();
+            if (d2 && d2.ip) {
+              return { ip: d2.ip, country: "Unknown", location: "Unknown" };
+            }
+          }
+        } catch (_) {}
+
+        return { ip: "Unavailable", country: "Unavailable", location: "Unavailable" };
+      }
+
+      function checkRequiredFields() {
+        const requiredEls = form.querySelectorAll("[required]");
+        for (const el of requiredEls) {
+          if (!String(el.value || "").trim()) {
+            return "Please fill in all required fields.";
+          }
+        }
+        return null;
+      }
+
+      async function postToGoogleSheet(payload) {
+        await fetchWithTimeout(SHEET_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        }, 8000);
+      }
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        clearAlerts();
+
+        const reqError = checkRequiredFields();
+        if (reqError) {
+          showError(reqError);
+          return;
+        }
+
+        const data = {
+          name: nameInput ? nameInput.value : "",
+          email: emailInput ? emailInput.value : "",
+          phone: phoneInput ? phoneInput.value : "",
+          project_type: projectSelect ? (projectSelect.value || "Not selected") : "Not selected",
+          budget: budgetSelect ? budgetSelect.value : "",
+          message: briefTextarea ? briefTextarea.value : ""
+        };
+
+        const originalBtnHtml = submitBtn ? submitBtn.innerHTML : 'Send message <i class="bi bi-send"></i>';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Sending...";
+        }
+
+        try {
+          const geo = await getVisitorGeo();
+          await postToGoogleSheet({
+            ...data,
+            ip: geo.ip,
+            country: geo.country,
+            location: geo.location,
+            page_url: window.location.href
+          });
+          showSuccess();
+          form.reset();
+        } catch (err) {
+          console.error("Submission error:", err);
+          showError("Could not send your enquiry right now. Please try again.");
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnHtml;
+          }
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
