@@ -16,12 +16,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://freelancerbros.example.com/portfolio</loc>
+    <loc>https://hirefreelancerbros.netlify.app/portfolio</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://freelancerbros.example.com/contact</loc>
+    <loc>https://hirefreelancerbros.netlify.app/contact</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
