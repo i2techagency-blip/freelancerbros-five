@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
-  // Portfolio Filter (for portfolio.html)
+  // Portfolio Filter (for portfolio)
   const filterBtns = document.querySelectorAll('[data-filter]');
   const portfolioItems = document.querySelectorAll('.portfolio-item');
 
